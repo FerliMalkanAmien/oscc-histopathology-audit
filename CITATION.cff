@@ -5,10 +5,22 @@ authors:
   - family-names: Amien
     given-names: Ferli Malkan
     orcid: "https://orcid.org/0009-0002-7126-5420"
+    affiliation: Institut Teknologi Sepuluh Nopember
   - family-names: Fatichah
     given-names: Chastine
     orcid: "https://orcid.org/0000-0002-7348-9762"
+    affiliation: Institut Teknologi Sepuluh Nopember
   - family-names: Yuniarti
     given-names: Anny
     orcid: "https://orcid.org/0000-0002-3234-4591"
-license: [CC-BY-4.0, MIT]
+    affiliation: Institut Teknologi Sepuluh Nopember
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - oral squamous cell carcinoma
+  - histopathology
+  - deep learning
+  - evaluation protocol
+  - label conflict
+  - reproducibility

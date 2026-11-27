@@ -1,0 +1,17 @@
+Pair,Type,Magnification,File A,Folder label A,File B,Folder label B
+1,Conflicting labels,100x,Normal_100x_72.jpg,Normal,OSCC_100x_347.jpg,OSCC
+2,Conflicting labels,100x,Normal_100x_73.jpg,Normal,OSCC_100x_346.jpg,OSCC
+3,Conflicting labels,100x,Normal_100x_74.jpg,Normal,OSCC_100x_345.jpg,OSCC
+4,Conflicting labels,400x,Normal_400x_176.jpg,Normal,OSCC_400x_111.jpg,OSCC
+5,Conflicting labels,400x,Normal_400x_177.jpg,Normal,OSCC_400x_112.jpg,OSCC
+6,Conflicting labels,400x,Normal_400x_178.jpg,Normal,OSCC_400x_113.jpg,OSCC
+7,Conflicting labels,400x,Normal_400x_179.jpg,Normal,OSCC_400x_114.jpg,OSCC
+8,Conflicting labels,400x,Normal_400x_180.jpg,Normal,OSCC_400x_115.jpg,OSCC
+9,Conflicting labels,400x,Normal_400x_181.jpg,Normal,OSCC_400x_116.jpg,OSCC
+10,Conflicting labels,400x,Normal_400x_182.jpg,Normal,OSCC_400x_117.jpg,OSCC
+11,Conflicting labels,400x,Normal_400x_183.jpg,Normal,OSCC_400x_118.jpg,OSCC
+12,Conflicting labels,400x,Normal_400x_57.jpg,Normal,OSCC_400x_330.jpg,OSCC
+13,Conflicting labels,400x,Normal_400x_58.jpg,Normal,OSCC_400x_331.jpg,OSCC
+14,Conflicting labels,400x,Normal_400x_59.jpg,Normal,OSCC_400x_332.jpg,OSCC
+15,Same label,100x,Normal_100x_5.jpg,Normal,Normal_100x_7.jpg,Normal
+16,Same label,400x,OSCC_400x_363.jpg,OSCC,OSCC_400x_472.jpg,OSCC
