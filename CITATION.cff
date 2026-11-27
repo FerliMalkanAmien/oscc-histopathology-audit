@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use these data or code, please cite the article."
 title: "Auditing Label Conflicts, Evaluation Protocols, and Data Splitting in Deep Learning for Oral Cancer Histopathology: data and code"
+repository-code: "https://github.com/FerliMalkanAmien/oscc-histopathology-audit"
 authors:
   - family-names: Amien
     given-names: Ferli Malkan
