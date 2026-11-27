@@ -1,0 +1,16 @@
+{
+  "title": "Auditing Label Conflicts, Evaluation Protocols, and Data Splitting in Deep Learning for Oral Cancer Histopathology: data and code",
+  "upload_type": "dataset",
+  "description": "Data and code supporting the article \"Auditing Label Conflicts, Evaluation Protocols, and Data Splitting in Deep Learning for Oral Cancer Histopathology\" (Indonesian Journal of Electrical Engineering and Informatics, submitted). Contents: test results of 12 baseline models across 3 domains and 3 partitioning schemes (108 rows with confusion matrices), an audit of 31 published studies on the Rahman et al. oral histopathology dataset, a list of 16 exact duplicate image pairs (14 with conflicting labels), and Python code that reproduces every statistic in the article. The images are not redistributed; they are available from Rahman et al., Mendeley Data, doi:10.17632/ftmp4cvtmb.2.",
+  "creators": [
+    {"name": "Amien, Ferli Malkan", "affiliation": "Institut Teknologi Sepuluh Nopember", "orcid": "0009-0002-7126-5420"},
+    {"name": "Fatichah, Chastine", "affiliation": "Institut Teknologi Sepuluh Nopember", "orcid": "0000-0002-7348-9762"},
+    {"name": "Yuniarti, Anny", "affiliation": "Institut Teknologi Sepuluh Nopember", "orcid": "0000-0002-3234-4591"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["oral squamous cell carcinoma", "histopathology", "deep learning", "evaluation protocol", "label conflict", "reproducibility"],
+  "related_identifiers": [
+    {"identifier": "10.17632/ftmp4cvtmb.2", "relation": "references", "resource_type": "dataset", "scheme": "doi"}
+  ]
+}
